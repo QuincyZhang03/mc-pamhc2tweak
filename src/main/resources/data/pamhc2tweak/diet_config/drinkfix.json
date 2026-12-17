@@ -1,0 +1,15 @@
+{
+  "items": {
+    "pamhc2crops:tealeafitem": {
+      "vegetable": 0.7
+    },
+    "pamhc2crops:coffeebeanitem": {
+      "protein": 0.6
+    },
+    "pamhc2crops:soybeanitem": {
+      "grain": 0.7,
+      "protein": 0.6,
+      "vegetable": 0.7
+    }
+  }
+}

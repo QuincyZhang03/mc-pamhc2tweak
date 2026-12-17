@@ -25,7 +25,7 @@ public abstract class DrinkFix {
     }
 
     @Inject(method = "getDrinkingSound", at = @At("RETURN"), cancellable = true)
-    public void inject$etDrinkingSound(CallbackInfoReturnable<SoundEvent> cir) {
+    public void inject$getDrinkingSound(CallbackInfoReturnable<SoundEvent> cir) {
         if ((Object) this instanceof ItemStack stack) {
             String itemKey = BuiltInRegistries.ITEM.getKey(stack.getItem()).toString();
             if (DrinksData.THICKS.contains(itemKey)) {

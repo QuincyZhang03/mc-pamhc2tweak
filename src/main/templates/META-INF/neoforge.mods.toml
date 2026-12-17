@@ -104,9 +104,17 @@ type = "optional"
 versionRange = "${pamhc2_version}"
 ordering = "AFTER"
 side = "BOTH"
+
 [[dependencies.pamhc2tweak]]
 modId = "pamhc2foodextended"
 type = "optional"
 versionRange = "${pamhc2_version}"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.pamhc2tweak]]
+modId = "hc2nerf"
+type = "optional"
+versionRange = "[1,)"
 ordering = "AFTER"
 side = "BOTH"
